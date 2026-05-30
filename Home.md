@@ -87,6 +87,8 @@ Description
 Returns a single transaction matching the given ID.
 
 Example Request
+
+
 curl.exe -u admin:momo2025 http://127.0.0.1:8000/transactions/1
 <img width="947" height="303" alt="image" src="https://github.com/user-attachments/assets/730a3490-9d82-42ee-8d40-9cedb81b252d" />
 
@@ -118,8 +120,11 @@ Request Body
   "receiver": "B"
 }
 Example Request
+
 curl.exe -u admin:momo2025 -X POST http://127.0.0.1:8000/transactions -H "Content-Type: application/json" --data-binary "@payload.json"
 Success Response (201 Created)
+
+
 
 <img width="441" height="272" alt="image" src="https://github.com/user-attachments/assets/f4cb19a0-aa4a-45e4-be79-f4b00b5a376d" />
 
@@ -141,11 +146,14 @@ Description
 Updates an existing transaction.
 
 Example Request
+
 curl.exe -u admin:momo2025 -X PUT "http://127.0.0.1:8000/transactions/1" -H "Content-Type: application/json" --data-binary "@update.json"
 Response (200 OK)
 {
   "message": "Transaction updated successfully"
 }
+
+
 <img width="747" height="328" alt="image" src="https://github.com/user-attachments/assets/a17e3f2d-b68b-44a7-a32e-c31cdbbd49a9" />
 
 5.5 DELETE TRANSACTION
@@ -161,6 +169,8 @@ Response (200 OK)
 {
   "message": "Transaction deleted successfully"
 }
+
+
 <img width="742" height="97" alt="image" src="https://github.com/user-attachments/assets/06297427-8192-4ce4-980d-4163c68b9281" />
 
 Error Response (404 Not Found)
@@ -241,11 +251,16 @@ Successful DELETE request
 
 
 GET request success
+
+
 </li>
 <img width="925" height="930" alt="Screenshot 2026-05-30 211621" src="https://github.com/user-attachments/assets/858d5479-0564-4560-bec9-596f6f0182aa" />
 
 
+
 Unauthorized access error
+
+
 </li>
 </ul>
 <hr data-start="5737" data-end="5740">
