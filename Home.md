@@ -48,6 +48,7 @@ XML Structure
 5.<hr data-start="817" data-end="820">
 <h1 data-start="822" data-end="838"> 2. API ENDPOINTS (CRUD OPERATIONS)/h1>
 
+
 5.1 Get all Transactions
 Endpoint
 GET /transactions
@@ -233,6 +234,8 @@ Server running
 <li data-start="5616" data-end="5637">
 GET request success
 </li>
+<img width="641" height="62" alt="image" src="https://github.com/user-attachments/assets/4613862e-8ae4-49b5-b6bb-d9aaa2b1dabc" />
+
 <li data-start="5638" data-end="5660">
 POST request success
 </li>
