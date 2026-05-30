@@ -150,25 +150,6 @@ Error Response (404 Not Found)
   "message": "Transaction does not exist"
 }
 </div></div>
-<hr data-start="4990" data-end="4993">
-<h2 data-start="4995" data-end="5011"> Conclusion</h2>
-<p data-start="5012" data-end="5131">Dictionary lookup is significantly faster because it directly accesses data using keys instead of scanning all records.</p>
-<hr data-start="5133" data-end="5136">
-<h2 data-start="5138" data-end="5166"> Improvement Suggestion</h2>
-<p data-start="5167" data-end="5194">Other efficient structures:</p>
-<ul data-start="5195" data-end="5301">
-<li data-start="5195" data-end="5236">
-Balanced Binary Search Trees (O(log n))
-</li>
-<li data-start="5237" data-end="5277">
-Indexed databases (SQLite, PostgreSQL)
-</li>
-<li data-start="5278" data-end="5301">
-Hash indexing systems
-</li>
-</ul>
-<hr data-start="5303" data-end="5306">
-<h1 data-start="5308" data-end="5323">
 
 <html>
 <body>
@@ -178,6 +159,7 @@ Hash indexing systems
 <li data-start="4595" data-end="4641">
 Iterates through all transactions one by one
 </li>
+
 <li data-start="4642" data-end="4669">
 Time Complexity: <strong data-start="4661" data-end="4669">O(n)</strong>
 </li>
@@ -186,14 +168,17 @@ Time Complexity: <strong data-start="4661" data-end="4669">O(n)</strong>
 <ul data-start="4694" data-end="4756">
 <li data-start="4694" data-end="4728">
 Uses a HashMap (id → transaction)
+
 </li>
 <li data-start="4729" data-end="4756">
 Time Complexity: <strong data-start="4748" data-end="4756">O(1)</strong>
 </li>
 </ul>
+
 <hr data-start="4758" data-end="4761">
-<h2 data-start="4763" data-end="4779">📊 Comparison</h2>
+<h2 data-start="4763" data-end="4779"> Comparison</h2>
 <div class="TyagGW_tableContainer"><div tabindex="-1" class="group TyagGW_tableWrapper flex flex-col-reverse w-fit">
+
 Method | Time Complexity | Efficiency
 -- | -- | --
 Linear Search | O(n) | Slow
@@ -259,7 +244,28 @@ Unauthorized access error
 </li>
 </ul>
 <hr data-start="5737" data-end="5740">
-<h1 data-start="5742" data-end="5760">📌
+<h1 data-start="5742" data-end="5760">
+
+<hr data-start="4990" data-end="4993">
+<h2 data-start="4995" data-end="5011"> Conclusion</h2>
+<p data-start="5012" data-end="5131">Dictionary lookup is significantly faster because it directly accesses data using keys instead of scanning all records.</p>
+<hr data-start="5133" data-end="5136">
+<h2 data-start="5138" data-end="5166"> Improvement Suggestion</h2>
+<p data-start="5167" data-end="5194">Other efficient structures:</p>
+<ul data-start="5195" data-end="5301">
+<li data-start="5195" data-end="5236">
+Balanced Binary Search Trees (O(log n))
+</li>
+<li data-start="5237" data-end="5277">
+Indexed databases (SQLite, PostgreSQL)
+</li>
+
+<li data-start="5278" data-end="5301">
+Hash indexing systems
+</li>
+</ul>
+<hr data-start="5303" data-end="5306">
+<h1 data-start="5308" data-end="5323">
 
  9.CONCLUSION</h1>
 <p data-start="5762" data-end="5964">The API successfully implements secure CRUD operations over XML data using Basic Authentication. The system demonstrates efficient data handling and comparison of search algorithms using DSA principles.</p>
