@@ -22,6 +22,9 @@ Username | Password
 admin | momo2025
 group5 | password123
 
+
+
+
 4. DATA FORMAT
 
 Each transaction is stored in XML and converted to JSON for API responses.
@@ -37,6 +40,8 @@ XML Structure
         <timestamp>2026-05-30</timestamp>
     </transaction>
 </transactions>
+
+
 
 5. API ENDPOINTS (CRUD OPERATIONS)
 5.1 GET ALL TRANSACTIONS
