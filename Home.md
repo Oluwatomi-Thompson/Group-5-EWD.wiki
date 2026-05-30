@@ -8,6 +8,7 @@
  1. INTRODUCTION</h1>
 <p data-start="445" data-end="710">This API is part of a Mobile Money (MoMo) SMS processing system. It provides secure access to transaction records stored in an XML dataset (<code data-start="585" data-end="606">modified_sms_v2.xml</code>). The API allows clients to perform CRUD operations (Create, Read, Update, Delete) on transaction data.</p>
 <p data-start="712" data-end="815">The system is built using Python’s built-in <code data-start="756" data-end="769">http.server</code> module and follows RESTful design principles.</p>
+
 <hr data-start="817" data-end="820">
 <h1 data-start="822" data-end="838"> 2. BASE URL</h1>
 <pre class="overflow-visible! px-0!" data-start="840" data-end="873"><div class="relative w-full mt-4 mb-1"><div class=""><div class="relative"><div class="h-full min-h-0 min-w-0"><div class="h-full min-h-0 min-w-0"><div class="border border-token-border-light border-radius-3xl corner-superellipse/1.1 rounded-3xl"><div class="h-full w-full border-radius-3xl bg-token-bg-elevated-secondary corner-superellipse/1.1 overflow-clip rounded-3xl lxnfua_clipPathFallback"><div class="pointer-events-none absolute end-1.5 top-1 z-2 md:end-2 md:top-1"></div><div class="relative"><div class="pe-11 pt-3"><div class="relative z-0 flex max-w-full"><div id="code-block-viewer" dir="ltr" class="q9tKkq_viewer cm-editor z-10 light:cm-light dark:cm-light flex h-full w-full flex-col items-stretch ͼs ͼ16"><div class="cm-scroller"><pre class="cm-content q9tKkq_readonly m-0"><code><span>http://127.0.0.1:8000</span></code></pre></div></div></div></div></div></div></div></div></div><div class=""><div class=""></div></div></div></div></div></pre>
@@ -25,7 +26,7 @@ group5 | password123
 
 
 
-4. DATA FORMAT
+4.#  DATA FORMAT
 
 Each transaction is stored in XML and converted to JSON for API responses.
 
@@ -43,7 +44,7 @@ XML Structure
 
 
 
-5. API ENDPOINTS (CRUD OPERATIONS)
+5.# API ENDPOINTS (CRUD OPERATIONS)
 5.1 GET ALL TRANSACTIONS
 Endpoint
 GET /transactions
@@ -247,7 +248,7 @@ Unauthorized access error
 <h1 data-start="5742" data-end="5760">
 
 <hr data-start="4990" data-end="4993">
-<h2 data-start="4995" data-end="5011"> Conclusion</h2>
+<h2 data-start="4995" data-end="5011"> COMMENT</h2>
 <p data-start="5012" data-end="5131">Dictionary lookup is significantly faster because it directly accesses data using keys instead of scanning all records.</p>
 <hr data-start="5133" data-end="5136">
 <h2 data-start="5138" data-end="5166"> Improvement Suggestion</h2>
