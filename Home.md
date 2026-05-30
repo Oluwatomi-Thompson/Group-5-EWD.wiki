@@ -244,22 +244,14 @@ GET request success
 </li>
 <img width="925" height="930" alt="Screenshot 2026-05-30 211621" src="https://github.com/user-attachments/assets/858d5479-0564-4560-bec9-596f6f0182aa" />
 
-<li data-start="5638" data-end="5660">
-POST request success
-</li>
-<li data-start="5661" data-end="5682">
-PUT request success
-</li>
-<li data-start="5683" data-end="5707">
-DELETE request success
-</li>
-<li data-start="5708" data-end="5735">
 
 Unauthorized access error
 </li>
 </ul>
 <hr data-start="5737" data-end="5740">
 <h1 data-start="5742" data-end="5760">
+<img width="741" height="72" alt="image" src="https://github.com/user-attachments/assets/fa9b09ae-4641-4b6e-9f8a-999f7bb8aa5d" />
+
 
 <hr data-start="4990" data-end="4993">
 <h2 data-start="4995" data-end="5011"> COMMENT</h2>
