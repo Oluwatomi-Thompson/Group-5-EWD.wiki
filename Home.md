@@ -226,15 +226,17 @@ Successful DELETE request
 <h1 data-start="5553" data-end="5572">
 
  8. SCREENSHOTS</h1>
-<p data-start="5574" data-end="5597">Include screenshots of:</p>
+<p data-start="5574" data-end="5597">screenshots of:</p>
 <ul data-start="5599" data-end="5735">
 <li data-start="5599" data-end="5615">
 Server running
 </li>
 <li data-start="5616" data-end="5637">
+<img width="641" height="62" alt="image" src="https://github.com/user-attachments/assets/1445a13b-b6bf-4636-a6cb-3d8e8751b176" />
+
 GET request success
 </li>
-<img width="641" height="62" alt="image" src="https://github.com/user-attachments/assets/4613862e-8ae4-49b5-b6bb-d9aaa2b1dabc" />
+<img width="925" height="930" alt="Screenshot 2026-05-30 211621" src="https://github.com/user-attachments/assets/858d5479-0564-4560-bec9-596f6f0182aa" />
 
 <li data-start="5638" data-end="5660">
 POST request success
