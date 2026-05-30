@@ -12,6 +12,12 @@
 <hr data-start="817" data-end="820">
 <h1 data-start="822" data-end="838"> 2. BASE URL</h1>
 <pre class="overflow-visible! px-0!" data-start="840" data-end="873"><div class="relative w-full mt-4 mb-1"><div class=""><div class="relative"><div class="h-full min-h-0 min-w-0"><div class="h-full min-h-0 min-w-0"><div class="border border-token-border-light border-radius-3xl corner-superellipse/1.1 rounded-3xl"><div class="h-full w-full border-radius-3xl bg-token-bg-elevated-secondary corner-superellipse/1.1 overflow-clip rounded-3xl lxnfua_clipPathFallback"><div class="pointer-events-none absolute end-1.5 top-1 z-2 md:end-2 md:top-1"></div><div class="relative"><div class="pe-11 pt-3"><div class="relative z-0 flex max-w-full"><div id="code-block-viewer" dir="ltr" class="q9tKkq_viewer cm-editor z-10 light:cm-light dark:cm-light flex h-full w-full flex-col items-stretch ͼs ͼ16"><div class="cm-scroller"><pre class="cm-content q9tKkq_readonly m-0"><code><span>http://127.0.0.1:8000</span></code></pre></div></div></div></div></div></div></div></div></div><div class=""><div class=""></div></div></div></div></div></pre>
+Server running
+</li>
+
+<li data-start="5616" data-end="5637">
+<img width="641" height="62" alt="image" src="https://github.com/user-attachments/assets/1445a13b-b6bf-4636-a6cb-3d8e8751b176" />
+
 <hr data-start="875" data-end="878">
 <h1 data-start="880" data-end="913"> 3. AUTHENTICATION &amp; SECURITY</h1>
 <h2 data-start="915" data-end="942"> Authentication Method</h2>
@@ -233,14 +239,6 @@ Successful DELETE request
 <hr data-start="5548" data-end="5551">
 <h1 data-start="5553" data-end="5572">
 
- 8. SCREENSHOTS</h1>
-<p data-start="5574" data-end="5597">screenshots of:</p>
-<ul data-start="5599" data-end="5735">
-<li data-start="5599" data-end="5615">
-Server running
-</li>
-<li data-start="5616" data-end="5637">
-<img width="641" height="62" alt="image" src="https://github.com/user-attachments/assets/1445a13b-b6bf-4636-a6cb-3d8e8751b176" />
 
 GET request success
 </li>
