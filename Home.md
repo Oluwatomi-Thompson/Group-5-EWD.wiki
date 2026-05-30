@@ -47,7 +47,8 @@ XML Structure
 
 5.<hr data-start="817" data-end="820">
 <h1 data-start="822" data-end="838"> 2. API ENDPOINTS (CRUD OPERATIONS)/h1>
-5.1 GET ALL TRANSACTIONS
+
+5.1 Get all Transactions
 Endpoint
 GET /transactions
 Description
