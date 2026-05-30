@@ -135,11 +135,13 @@ Description
 Updates an existing transaction.
 
 Example Request
-curl.exe -u admin:momo2025 -X PUT http://127.0.0.1:8000/transactions/1 -H "Content-Type: application/json" -d "{\"amount\":9000}"
+curl.exe -u admin:momo2025 -X PUT "http://127.0.0.1:8000/transactions/1" -H "Content-Type: application/json" --data-binary "@update.json"
 Response (200 OK)
 {
   "message": "Transaction updated successfully"
 }
+<img width="747" height="328" alt="image" src="https://github.com/user-attachments/assets/a17e3f2d-b68b-44a7-a32e-c31cdbbd49a9" />
+
 5.5 DELETE TRANSACTION
 Endpoint
 DELETE /transactions/{id}
@@ -153,6 +155,8 @@ Response (200 OK)
 {
   "message": "Transaction deleted successfully"
 }
+<img width="742" height="97" alt="image" src="https://github.com/user-attachments/assets/06297427-8192-4ce4-980d-4163c68b9281" />
+
 Error Response (404 Not Found)
 {
   "error": "Not Found",
