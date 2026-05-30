@@ -78,11 +78,12 @@ Error Response (401 Unauthorized)
 Endpoint
 GET /transactions/{id}
 Description
-
 Returns a single transaction matching the given ID.
 
 Example Request
 curl.exe -u admin:momo2025 http://127.0.0.1:8000/transactions/1
+<img width="947" height="303" alt="image" src="https://github.com/user-attachments/assets/730a3490-9d82-42ee-8d40-9cedb81b252d" />
+
 Response (200 OK)
 {
   "id": 1,
@@ -113,6 +114,9 @@ Request Body
 Example Request
 curl.exe -u admin:momo2025 -X POST http://127.0.0.1:8000/transactions -H "Content-Type: application/json" --data-binary "@payload.json"
 Success Response (201 Created)
+
+<img width="441" height="272" alt="image" src="https://github.com/user-attachments/assets/f4cb19a0-aa4a-45e4-be79-f4b00b5a376d" />
+
 {
   "status": "created",
   "message": "Transaction saved successfully",
