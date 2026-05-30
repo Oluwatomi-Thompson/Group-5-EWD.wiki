@@ -26,7 +26,8 @@ group5 | password123
 
 
 
-4.#  DATA FORMAT
+4.<hr data-start="817" data-end="820">
+<h1 data-start="822" data-end="838"> 2. DATA FORMAT</h1>
 
 Each transaction is stored in XML and converted to JSON for API responses.
 
@@ -44,7 +45,8 @@ XML Structure
 
 
 
-5.# API ENDPOINTS (CRUD OPERATIONS)
+5.<hr data-start="817" data-end="820">
+<h1 data-start="822" data-end="838"> 2. API ENDPOINTS (CRUD OPERATIONS)/h1>
 5.1 GET ALL TRANSACTIONS
 Endpoint
 GET /transactions
